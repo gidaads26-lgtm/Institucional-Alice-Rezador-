@@ -60,8 +60,12 @@ def og():
     foto = Image.open(AQUI / "fotos" / "hero.jpg").convert("RGB")
     fw, fh = 352, 430
     fx, fy = (W - fw) // 2, 100
-    alvo = foto.resize((fw * S, int(fw * S * foto.height / foto.width)), Image.LANCZOS)
-    alvo = alvo.crop((0, 0, fw * S, fh * S))
+    # recorte que cobre a moldura, centrado no rosto
+    esc = max(fw * S / foto.width, fh * S / foto.height)
+    alvo = foto.resize((round(foto.width * esc), round(foto.height * esc)), Image.LANCZOS)
+    x0 = (alvo.width - fw * S) // 2
+    y0 = min(alvo.height - fh * S, round((alvo.height - fh * S) * 0.3))
+    alvo = alvo.crop((x0, y0, x0 + fw * S, y0 + fh * S))
     masc = Image.new("L", (fw * S, fh * S), 0)
     ImageDraw.Draw(masc).rounded_rectangle((0, 0, fw * S, fh * S), 36 * S, fill=255)
     im.paste(alvo, (fx * S, fy * S), masc)

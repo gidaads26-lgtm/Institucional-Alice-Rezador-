@@ -150,7 +150,7 @@ p{margin:0}
 .moldura{position:relative;border-radius:var(--raio-foto);overflow:hidden;background:#2A4433}
 .moldura img{width:100%;height:100%;object-fit:cover}
 .hero .moldura{aspect-ratio:4/5}
-.hero .moldura img{object-position:38% 12%}
+.hero .moldura img{object-position:52% 30%}
 .pilha{display:grid;gap:.75rem;margin-top:-2.75rem;position:relative;z-index:2;padding-inline:.75rem}
 .carta{display:flex;align-items:center;gap:.75rem;background:var(--verde);color:var(--marfim);border:1px solid rgba(242,239,232,.22);border-radius:18px;padding:.85rem 1.05rem;font-size:.98rem;line-height:1.35;box-shadow:0 18px 34px -18px rgba(10,20,13,.55)}
 .carta b{font-weight:600}
@@ -166,7 +166,7 @@ p{margin:0}
   .hero__txt{text-align:center}
   .hero__sub{margin-inline:auto}
   .hero .moldura{aspect-ratio:auto;height:min(58vh,400px)}
-  .hero .moldura img{object-position:38% 10%}
+  .hero .moldura img{object-position:52% 28%}
   .hero__foto{max-width:420px}
 }
 @media(min-width:768px){.hero__grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.5rem}}
@@ -480,7 +480,7 @@ p{margin:0}
         </div>
       </div>
       <div class="hero__foto rv-f" id="hero-foto">
-        <div class="moldura"><img src="{{FOTO_HERO}}" alt="Alice Rezador sorrindo, sentada em seu consultório com plantas ao fundo" width="1000" height="1250" fetchpriority="high"></div>
+        <div class="moldura"><img src="{{FOTO_HERO}}" alt="Alice Rezador sorrindo, num jardim com bambus, samambaias e uma pequena fonte de água" width="896" height="896" fetchpriority="high"></div>
         <div class="pilha">
           <div class="carta carta--a" style="--i:0"><svg class="ico" aria-hidden="true"><use href="#i-relogio"/></svg><span><b>Mais de 15 anos</b> ajudando pessoas</span></div>
           <div class="carta carta--b" style="--i:1"><svg class="ico" aria-hidden="true"><use href="#i-folha"/></svg><span>Foco em <b>ansiedade e depressão</b></span></div>
@@ -668,7 +668,7 @@ p{margin:0}
     <div class="trilha" aria-hidden="true" style="inset:-30% auto auto -10%"><i></i><i></i><i></i></div>
     <div class="wrap">
       <h2 class="rv-t" id="t-final">O alívio pode começar <em>por uma conversa</em></h2>
-      <p class="lead rv" style="--d:1">Me escreva pelo WhatsApp contando um pouco do que está vivendo. A gente combina o dia da sua consulta de avaliação, no consultório ou por vídeo.</p>
+      <p class="lead rv" style="--d:1">Me escreva pelo WhatsApp contando um pouco do que está vivendo. A gente combina o dia da sua consulta de avaliação.</p>
       <div class="acoes rv" style="--d:2">
         <a class="btn btn--claro" data-wa="agendar" href="#" target="_blank" rel="noopener"><span class="btn__face"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quero agendar minha consulta<span class="brilho"></span></span></a>
       </div>
@@ -682,7 +682,7 @@ p{margin:0}
     <div class="rodape__nome">Alice Rezador</div>
     <div class="rodape__prof">Psicanalista e Hipnoterapeuta Clínica</div>
     <a class="link" data-wa="agendar" href="#" target="_blank" rel="noopener">Agende sua consulta de avaliação</a>
-    <address>{{ENDERECO_LINHA}}<br>Presencial e online.</address>
+    <address>{{ENDERECO_LINHA}}</address>
     <div class="redes">
       <a class="redondo" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener" aria-label="Instagram de Alice Rezador"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg></a>
       <a class="redondo" data-wa="agendar" href="#" target="_blank" rel="noopener" aria-label="WhatsApp de Alice Rezador"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>

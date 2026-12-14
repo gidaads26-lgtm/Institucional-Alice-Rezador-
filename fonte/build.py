@@ -25,7 +25,7 @@ ENDERECO = {
 # Domínio final (sem barra no fim). Troque quando o endereço definitivo existir.
 DOMINIO = "https://institucional-alice-rezador.vercel.app"
 # Aumente a cada troca da imagem de compartilhamento (o WhatsApp guarda a prévia em cache).
-OG_V = 1
+OG_V = 2
 
 # Link do perfil no Google Meu Negócio. Enquanto não existir, abre uma busca no Google Maps.
 GOOGLE_NEGOCIO = None
