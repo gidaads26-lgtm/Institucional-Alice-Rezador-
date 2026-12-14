@@ -33,7 +33,7 @@ GOOGLE_NEGOCIO = None
 # Fotos (até 1000px de largura, já comprimidas na pasta fotos/)
 FOTO_HERO = "fotos/hero.jpg"
 FOTO_SOBRE = "fotos/sobre.jpg"
-FOTO_CONSULTORIO = None             # ex.: "fotos/consultorio.jpg" quando chegar
+FOTO_CONSULTORIO = "fotos/consultorio.jpg"
 
 # Depoimentos reais e autorizados. Deixe a lista vazia para esconder a seção.
 # Formato: {"nome": "Maria S.", "tema": "Ansiedade", "texto": "...", "foto": None}
@@ -71,8 +71,8 @@ def mapa_url(com_nome=False):
 
 def bloco_consultorio():
     if FOTO_CONSULTORIO:
-        return (f'<img src="{data_uri(FOTO_CONSULTORIO)}" alt="Consultório de {NOME} em Jaú/SP" '
-                f'width="1000" height="1250" loading="lazy">')
+        return (f'<img src="{data_uri(FOTO_CONSULTORIO)}" alt="Sala de atendimento do consultório de {NOME} em Jaú/SP, com poltrona, mesa e cortina azul" '
+                f'width="1000" height="750">')
     return ('<div class="consultorio-vazio"><svg class="ico" aria-hidden="true"><use href="#i-folha"/></svg>'
             f'<b>Consultório na {ENDERECO["bairro"]}</b><span>{ENDERECO["cidade"]}/{ENDERECO["uf"]}</span></div>')
 

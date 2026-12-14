@@ -270,6 +270,7 @@ p{margin:0}
 /* local */
 .local__grid{display:grid;gap:2rem}
 .local .moldura{aspect-ratio:4/3}
+.local .moldura img{object-position:50% 50%}
 .consultorio-vazio{display:grid;place-items:center;align-content:center;gap:1rem;height:100%;padding:2rem;text-align:center;color:var(--nevoa);background:var(--floresta)}
 .consultorio-vazio .ico{width:54px;height:54px;color:var(--rose);stroke-width:1.2}
 .consultorio-vazio b{font-family:var(--serif);font-weight:500;font-size:1.5rem;color:var(--marfim)}
@@ -283,7 +284,7 @@ p{margin:0}
 .online ul{list-style:none;padding:0;margin:.9rem 0 1.25rem;display:grid;gap:.6rem}
 .online li{display:flex;gap:.7rem;align-items:center;line-height:1.4}
 .online li .ico{color:var(--rose)}
-@media(min-width:900px){.local__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:start}.local .moldura{aspect-ratio:4/5;position:sticky;top:96px}}
+@media(min-width:900px){.local__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:start}.local .moldura{position:sticky;top:110px}}
 @media(max-width:899px){.local__txt>h2,.local__txt>.lead{text-align:center;margin-inline:auto}}
 
 /* depoimentos */
@@ -298,18 +299,15 @@ p{margin:0}
 .sobre__foto{position:relative;max-width:440px;width:100%;justify-self:center}
 .sobre .moldura{aspect-ratio:3/4}
 .sobre .moldura img{object-position:50% 18%}
-.sobre .pilha{margin-top:-3rem}
 .script{font-family:"Ephesis",cursive;font-size:2.4rem;line-height:1;color:var(--amora);display:block;margin-bottom:.1rem}
 .sobre__txt p{color:var(--texto2);margin-top:1rem;max-width:60ch}
 .sobre__txt p.lead{margin-top:1.25rem}
-.citacao{margin:1.75rem 0 0;background:var(--verde);color:var(--marfim);border-radius:22px;padding:1.4rem 1.5rem;font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.45}
 .assina{margin-top:1.25rem;font-size:.98rem;color:var(--texto)}
 .assina b{font-weight:600}
 @media(min-width:900px){
   .sobre__grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:5rem;align-items:center}
-  .sobre .pilha{position:absolute;right:-3.5rem;left:auto;bottom:2rem;width:250px;margin:0;padding:0}
 }
-@media(max-width:899px){.sobre__txt{text-align:center}.sobre__txt p{margin-inline:auto}.citacao{text-align:left}}
+@media(max-width:899px){.sobre__txt{text-align:center}.sobre__txt p{margin-inline:auto}}
 
 /* faq */
 .faq__grid{display:grid;gap:2.5rem}
@@ -339,10 +337,6 @@ p{margin:0}
 @media(max-width:767px){.final h2 em{display:inline}}
 .final .lead{margin:1.25rem auto 0}
 .final .acoes{justify-content:center}
-.final .redondo{color:var(--marfim);width:56px;height:56px}
-@media(max-width:767px){.final .acoes{flex-wrap:nowrap;gap:.7rem}.final .acoes .btn{width:auto;flex:1;max-width:none;min-width:0}.final .btn__face{padding-inline:.9rem;font-size:.95rem;gap:.5rem;white-space:nowrap}.final .redondo{width:50px;height:50px}}
-@media(max-width:400px){.final .btn__face .ico-wa{display:none}}
-@media(max-width:380px){.final .acoes{gap:.55rem}.final .btn__face{font-size:.9rem;padding-inline:.7rem}.final .redondo{width:48px;height:48px}}
 
 /* rodapé */
 .rodape{background:var(--tinta);color:var(--nevoa);text-align:center;padding:3.75rem 0 calc(2rem + env(safe-area-inset-bottom));margin-top:clamp(.5rem,1.4vw,1rem);border-radius:var(--raio-painel) var(--raio-painel) 0 0}
@@ -390,7 +384,6 @@ p{margin:0}
 .js .rv-f.in .carta{opacity:1;transition-delay:calc(.55s + var(--i)*.14s)}
 .js .rv-f.in .carta--a{transform:rotate(-2.2deg)}
 .js .rv-f.in .carta--b{transform:rotate(1.6deg)}
-.js .rv-f.in .carta--c{transform:rotate(-1deg)}
 .js .frases .frase{opacity:0;transform:translateY(calc(var(--i)*-30px)) rotate(calc((var(--i) - 2)*4deg));transition:opacity .45s var(--ease),transform .85s var(--ease),background-color .35s var(--ease),box-shadow .35s var(--ease);transition-delay:calc(var(--i)*90ms)}
 .js .frases.in .frase{opacity:1;transform:none}
 @media(min-width:900px){
@@ -412,7 +405,7 @@ p{margin:0}
   .js .rv-f .moldura{clip-path:none!important}
   .js .rv-f .moldura img{transform:none!important}
   .js .frases .frase{transform:none}
-  .js .rv-f .carta--a{transform:rotate(-2.2deg)}.js .rv-f .carta--b{transform:rotate(1.6deg)}.js .rv-f .carta--c{transform:rotate(-1deg)}
+  .js .rv-f .carta--a{transform:rotate(-2.2deg)}.js .rv-f .carta--b{transform:rotate(1.6deg)}
   .faq details::details-content{transition:none}
 }
 </style>
@@ -424,7 +417,6 @@ p{margin:0}
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
   <symbol id="i-g" viewBox="0 0 24 24"><path d="M19.6 10.6H12v3h4.3a4.6 4.6 0 1 1-1.3-4.8l2.1-2.1A7.6 7.6 0 1 0 19.6 12z"/></symbol>
   <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
-  <symbol id="i-capelo" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6v4.1c1.5 1.4 3.4 2.1 5.5 2.1s4-.7 5.5-2.1v-4.1"/><path d="M21.5 9.5v5"/></symbol>
   <symbol id="i-fala" viewBox="0 0 24 24"><path d="M4.5 5.5h15v10h-8.2L7 19v-3.5H4.5z"/><path d="M8.5 9.5h7M8.5 12h4.5"/></symbol>
   <symbol id="i-ondas" viewBox="0 0 24 24"><path d="M3 8.5c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 13c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 17.5c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></symbol>
   <symbol id="i-rota" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6.5a3 3 0 0 0 0-6h-5a3 3 0 0 1 0-6H16"/></symbol>
@@ -441,8 +433,6 @@ p{margin:0}
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
   <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></symbol>
-  <symbol id="i-balanca" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></symbol>
-  <symbol id="i-livro" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7.5 4.5 4 4.5v13c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2v-13c-3.5 0-6 .5-8 2z"/><path d="M12 6.5v13"/></symbol>
 </svg>
 
 <header class="topo" id="topo">
@@ -636,19 +626,13 @@ p{margin:0}
   <div class="wrap sobre__grid">
     <div class="sobre__foto rv-f" id="sobre-foto">
       <div class="moldura"><img src="{{FOTO_SOBRE}}" alt="Retrato de Alice Rezador de blazer branco, com as mãos na lapela" width="800" height="1067"></div>
-      <div class="pilha">
-        <div class="carta carta--a" style="--i:0"><svg class="ico" aria-hidden="true"><use href="#i-capelo"/></svg><span>Pós-graduada em <b>Psicanálise</b></span></div>
-        <div class="carta carta--b" style="--i:1"><svg class="ico" aria-hidden="true"><use href="#i-balanca"/></svg><span>Formada em <b>Direito</b></span></div>
-        <div class="carta carta--c" style="--i:2"><svg class="ico" aria-hidden="true"><use href="#i-livro"/></svg><span>Cursando <b>Terapia Ocupacional</b></span></div>
-      </div>
     </div>
     <div class="sobre__txt">
       <span class="script rv" aria-hidden="true">Sobre mim</span>
       <h2 class="rv-t" id="t-sobre">Alice Rezador</h2>
       <p class="lead rv" style="--d:1">Sou psicanalista e hipnoterapeuta clínica. Há mais de 15 anos acompanho pessoas que convivem com ansiedade, depressão e dores emocionais que já duram tempo demais.</p>
       <p class="rv" style="--d:2">Sou pós-graduada em Psicanálise e uso a hipnose clínica e a PNL nas consultas, que acontecem no meu consultório em Jaú/SP e também online. Antes de chegar aqui me formei em Direito, e hoje curso Terapia Ocupacional.</p>
-      <blockquote class="citacao rv" style="--d:3">“Meu trabalho é focado em trazer alívio para as crises e ajudar você a se reconectar com a sua própria essência.”</blockquote>
-      <p class="assina rv" style="--d:3"><b>Alice Rezador</b>, Psicanalista e Hipnoterapeuta Clínica</p>
+      <p class="assina rv" style="--d:2"><b>Alice Rezador</b>, Psicanalista e Hipnoterapeuta Clínica</p>
       <div class="acoes rv" style="--d:4">
         <a class="btn btn--verde" data-wa="agendar" href="#" target="_blank" rel="noopener"><span class="btn__face"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Agendar minha consulta<span class="brilho"></span></span></a>
         <a class="btn btn--linha" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener"><span class="btn__face"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg>Siga no Instagram</span></a>
@@ -687,7 +671,6 @@ p{margin:0}
       <p class="lead rv" style="--d:1">Me escreva pelo WhatsApp contando um pouco do que está vivendo. A gente combina o dia da sua consulta de avaliação, no consultório ou por vídeo.</p>
       <div class="acoes rv" style="--d:2">
         <a class="btn btn--claro" data-wa="agendar" href="#" target="_blank" rel="noopener"><span class="btn__face"><svg class="ico ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quero agendar minha consulta<span class="brilho"></span></span></a>
-        <a class="redondo" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener" aria-label="Instagram de Alice Rezador"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg></a>
       </div>
     </div>
   </div>
